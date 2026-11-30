@@ -1,5 +1,5 @@
-const CACHE = 'tinylibretto-v19';
-const FILES = ['./', './index.html', './version.js', './style.css', './segreteria.css', './app.js', './prompt-ai.txt', './novita.txt', './icon.svg', './favicon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'tinylibretto-v20';
+const FILES = ['./', './index.html', './version.js', './style.css', './segreteria.css', './js/utilita.js', './js/icone.js', './js/stato.js', './js/calcoli.js', './js/iphone.js', './js/tema.js', './js/landing-demo.js', './js/modale-esame.js', './js/schede.js', './js/registro.js', './js/proiezione.js', './js/pianificazione.js', './js/grafici.js', './js/statistiche.js', './js/impostazioni.js', './js/import-export.js', './js/novita.js', './js/avvio.js', './prompt-ai.txt', './novita.txt', './icon.svg', './favicon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   // cache: 'reload' scavalca la cache HTTP, così la versione nuova non salva copie vecchie
